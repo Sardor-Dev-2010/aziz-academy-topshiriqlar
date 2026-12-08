@@ -1,0 +1,1 @@
+print('Salom, {}!'.format(input()))
