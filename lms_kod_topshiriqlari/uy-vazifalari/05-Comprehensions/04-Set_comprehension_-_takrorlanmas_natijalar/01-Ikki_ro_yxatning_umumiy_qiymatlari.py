@@ -1,0 +1,5 @@
+first = list(map(int, input().split()))
+second = set(map(int, input().split()))
+res = list({x for x in first if x in second})
+res.sort()
+print(res)
