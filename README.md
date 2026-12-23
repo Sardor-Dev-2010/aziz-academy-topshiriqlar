@@ -4,16 +4,16 @@
 
 ## 📊 Umumiy progress
 
-`███████████░░░░░░░░░` **55%**  (98/179 mavzu)
+`███████████░░░░░░░░░` **55%**  (99/179 mavzu)
 
-- ⭐ Jami ball: **168702**
-- 📤 GitHubga yuborilgan topshiriqlar: **1831**
+- ⭐ Jami ball: **169524**
+- 📤 GitHubga yuborilgan topshiriqlar: **1833**
 
 ## 🎯 Qaysi mavzuga yetdingiz
 
-**MODUL 8 — Xatolar, Test va Debug** → **pytest bilan test ⭐ - zamonaviy test yozish**
+**MODUL 8 — Xatolar, Test va Debug** → **TDD tushunchasi - avval test, keyin kod**
 
-➡️ Keyingi mavzu: *TDD tushunchasi - avval test, keyin kod*
+➡️ Keyingi mavzu: *Toza kod tavsiyalari 🔁 - xatosiz kod yozish prinsiplari*
 
 <details open>
 <summary>Shu moduldagi mavzular</summary>
@@ -25,8 +25,8 @@
 - ✅ assert - o'z-o'zini tekshirish
 - ✅ logging moduli ⭐ - print o'rniga professional log
 - ✅ Debugging - print-debug vs debugger (pdb / IDE)
-- ✅ pytest bilan test ⭐ - zamonaviy test yozish  ← yetgan joyingiz
-- ⬜ TDD tushunchasi - avval test, keyin kod
+- ✅ pytest bilan test ⭐ - zamonaviy test yozish
+- ✅ TDD tushunchasi - avval test, keyin kod  ← yetgan joyingiz
 - ⬜ Toza kod tavsiyalari 🔁 - xatosiz kod yozish prinsiplari
 - ⬜ doctest tushunchasi
 
@@ -43,7 +43,7 @@
 | 5 | ✅ Comprehensions | `██████████` 100% | 5/5 |
 | 6 | ✅ Funksiyalar | `██████████` 100% | 12/12 |
 | 7 | ✅ Modullar va Fayllar | `██████████` 100% | 15/15 |
-| 8 | 🔸 Xatolar, Test va Debug | `███████░░░` 73% | 8/11 |
+| 8 | 🔸 Xatolar, Test va Debug | `████████░░` 82% | 9/11 |
 | 9 | ⬜ OOP (Obyektga Yo'naltirilgan Dasturlash) | `░░░░░░░░░░` 0% | 0/18 |
 | 10 | ⬜ Iterator, Generator, Decorator | `░░░░░░░░░░` 0% | 0/10 |
 | 11 | ⬜ Git va Version Control | `░░░░░░░░░░` 0% | 0/6 |
@@ -59,4 +59,4 @@
 - `lms_yozma_topshiriqlari/` — yozma javoblar
 
 ---
-<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-23 12:30</sub>
+<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-23 13:16</sub>
