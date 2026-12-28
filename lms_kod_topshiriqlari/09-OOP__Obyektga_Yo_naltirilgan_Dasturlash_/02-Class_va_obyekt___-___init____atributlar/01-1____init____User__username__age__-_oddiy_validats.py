@@ -1,16 +1,14 @@
 class User:
     def __init__(self, username, age):
-        self.username = username
+        self.username = username.strip()
         self.age = age
-username = input().strip()
+
 try:
+    username = input().strip()
     age = int(input().strip())
-except ValueError:
-    print("BAD")
-else:
-    if username and 0 <= age <= 120:
-        u = User(username, age)
-        print(f"USER={u.username} AGE={u.age}")
-    else:
-        print("BAD")
-    
+    u = User(username, age)
+    if not u.username or not (0 <= u.age <= 120):
+        raise ValueError
+    print('USER=' + u.username + ' AGE=' + str(u.age))
+except (ValueError, EOFError):
+    print('BAD')
