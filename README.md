@@ -6,8 +6,8 @@
 
 `████████████░░░░░░░░` **62%**  (111/179 mavzu)
 
-- ⭐ Jami ball: **180858**
-- 📤 GitHubga yuborilgan topshiriqlar: **1988**
+- ⭐ Jami ball: **180863**
+- 📤 GitHubga yuborilgan topshiriqlar: **1989**
 
 ## 🎯 Qaysi mavzuga yetdingiz
 
