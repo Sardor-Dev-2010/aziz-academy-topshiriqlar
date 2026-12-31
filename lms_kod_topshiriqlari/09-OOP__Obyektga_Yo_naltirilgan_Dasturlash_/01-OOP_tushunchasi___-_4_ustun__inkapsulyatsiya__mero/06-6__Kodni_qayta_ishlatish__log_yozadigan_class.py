@@ -1,13 +1,15 @@
+import sys
 class LoggerMixin:
     def log(self, msg):
-        print(f'LOG:{msg}')
+        print('LOG:' + msg)
+
 class Service(LoggerMixin):
     def run(self, action):
         self.log(action)
         print('DONE')
-action = input().strip()
-if action:
-    Service().run(action)
-else:
+
+action = sys.stdin.read().strip()
+if not action:
     print('BAD')
-    
+else:
+    Service().run(action)
