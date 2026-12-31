@@ -1,0 +1,1 @@
+print('Narx: %s so''m' % input())
